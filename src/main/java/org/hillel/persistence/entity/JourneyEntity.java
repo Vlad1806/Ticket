@@ -1,5 +1,6 @@
 package org.hillel.persistence.entity;
 
+import lombok.Data;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -24,6 +25,7 @@ import java.util.*;
 })
 @DynamicUpdate
 @DynamicInsert
+@Data
 public class JourneyEntity extends AbstractModifyEntity<Long>{
 
     @Column(name = "station_from")

@@ -149,5 +149,4 @@ public class TicketClient<E> {
     public void removeVehicleSeat(VehicleSeatEntity vehicleSeatEntity){
         transactionalVehicleSeatService.remove(vehicleSeatEntity);
     }
-
 }

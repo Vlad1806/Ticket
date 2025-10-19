@@ -31,7 +31,7 @@ public class VehicleRepository extends CommonRepository<VehicleEntity,Long> {
 
 //    @Override
 //    public Collection<VehicleEntity> findAll() {
-////        return entityManager.createNamedQuery("findAll",VehicleEntity.class).getResultList();
+//        return entityManager.createNamedQuery("findAll",VehicleEntity.class).getResultList();
 //        return entityManager.createNamedStoredProcedureQuery("findAllVehicle").getResultList();
 //    }
 

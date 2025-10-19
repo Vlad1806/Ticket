@@ -5,7 +5,9 @@ import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hillel.persistence.entity.util.YesNoConvector;
 
-import javax.persistence.*;
+import javax.persistence.Column;
+import javax.persistence.Convert;
+import javax.persistence.MappedSuperclass;
 import java.io.Serializable;
 import java.time.Instant;
 

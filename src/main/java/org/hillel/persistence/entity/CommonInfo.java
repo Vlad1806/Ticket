@@ -10,6 +10,7 @@ import javax.persistence.Embeddable;
 @Setter
 @Embeddable
 public class CommonInfo {
+
     @Column(name = "name")
     private String name;
 
